@@ -1,0 +1,9 @@
+matplotlib
+seaborn 
+
+lxml
+torch
+torchvision
+adjustText
+scikit-learn
+openpyxl

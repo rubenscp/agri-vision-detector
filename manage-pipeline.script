@@ -1,0 +1,13 @@
+#PBS -N avd-pipeline
+#PBS -q workq
+#PBS -m abe
+#PBS -e avd-pipeline-errors 
+#PBS -o avd-pipeline-output
+
+source ~/project/agri-vision-detector/venv-agri-vision-detector/bin/activate   
+# module load cuda/11.5.0-intel-2022.0.1
+python ~/project/agri-vision-detector/pipeline/manage_pipeline.py --os linux --parameter manage_pipeline_parameters_linux_tropispore_dataset.json
+                                                                                         
+# python -m ~/project/agri-vision-detector/pipeline/manage_pipeline --os linux --parameter manage_pipeline_parameters_linux_tropispore_dataset.json
+
+# python -m pipeline.manage_pipeline --os linux --parameter manage_pipeline_parameters_linux_tropispore_dataset.json
