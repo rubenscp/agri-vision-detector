@@ -12,21 +12,22 @@
 <img src="src/docs//agri-vision-detector-pipeline-diagram.png" width="60%" height="60%">
 
 
-### [1. Image Preprocessing](image-preprocessing.md)
+### [1. Image Preprocessing](src/docs/image-preprocessing.md)
 
-### [2. ](image-preprocessing.md)
-
-
-### [3. ](image-preprocessing.md)
+### [2. ](src/docs/image-preprocessing.md)
 
 
-### [4. ](image-preprocessing.md)
+### [3. ](src/docs/image-preprocessing.md)
 
 
-### [5. ](image-preprocessing.md)
+### [4. ](src/docs/image-preprocessing.md)
 
 
-### [6. ](image-preprocessing.md)
+### [5. ](src/docs/image-preprocessing.md)
+
+
+### [6. ](src/docs/image-preprocessing.md)
+
 
 
 
