@@ -9,7 +9,7 @@
 <!-- ![](x_docs/agri-vision-detector-pipeline-diagram.png) -->
 
 <!-- <img src="x_docs/agri-vision-detector-pipeline-diagram.png" width="500" height="800"> -->
-<img src="docs//agri-vision-detector-pipeline-diagram.png" width="60%" height="60%">
+<img src="src/docs//agri-vision-detector-pipeline-diagram.png" width="60%" height="60%">
 
 
 ### [1. Image Preprocessing](image-preprocessing.md)
