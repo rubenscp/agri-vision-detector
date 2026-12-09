@@ -7,7 +7,7 @@ Starting AgriVision detector pipeline...
 ###########################################
 
 Operational System: linux
-full_path_project : /home/m353611/project/agri-vision-detector
+full_path_project : /home/m353611/project/agri-vision-detector/src
 parameters:
 {
     "input": {

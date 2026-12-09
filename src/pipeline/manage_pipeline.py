@@ -5,10 +5,11 @@ Description: Implements the management of the AgriVision detector pipeline.
 Authors: 
     Dr. Rubens de Castro Pereira - Research and Development at Embrapa Rice and Beans 
     Dr. Ricardo da Silva Torres - AIN at Wageningen University & Research
+    Dr. Murillo Lobo Jr. - Research and Development at Embrapa Rice and Beans 
 Date: 20/11/2026 
 Version: 1.0
 Command line:
-- python .\my-python-modules\manage_pipeline.py --os windows --parameter manage_pipeline_parameters_linux_tropispore_dataset.json
+- python .{contra-barra}my-python-modules{contra-barra}manage_pipeline.py --os windows --parameter manage_pipeline_parameters_linux_tropispore_dataset.json
 
 """
 
@@ -75,7 +76,7 @@ def main():
         # full_path_project = 'E:\Doctorate\White-Mold-Applications\wm-model-diversity'
         full_path_project = ''
     else:
-        full_path_project = '/home/m353611/project/agri-vision-detector'
+        full_path_project = '/home/m353611/project/agri-vision-detector/src'
 
     print(f'full_path_project : {full_path_project}')
 
